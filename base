@@ -1,0 +1,15 @@
+index.html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Base Bayi App</title>
+
+  <!-- STIKER BASE -->
+  <meta name="base:app_id" content="694f65b8c63ad876c9081522" />
+</head>
+<body>
+  <h1>Halo Base 👶</h1>
+  <p>Ini website pertamaku.</p>
+</body>
+</html>
